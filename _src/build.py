@@ -5,7 +5,7 @@ from pathlib import Path
 
 UPDATED = 'November 19, 2026'
 # A page changed after that carries its own date.
-PAGE_UPDATED = {'privacy': 'November 20, 2026'}
+PAGE_UPDATED = {'privacy': 'December 12, 2026'}
 EMAIL = 'jabrow@bkverse.com'
 APP = 'Jabrow: Muay Thai &amp; Boxing'
 ROOT = Path(__file__).resolve().parent.parent
